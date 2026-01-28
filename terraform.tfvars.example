@@ -1,0 +1,29 @@
+# AWS Configuration
+aws_region = "us-east-1"
+environment = "demo"
+
+# Project Configuration
+project_name = "mi-vecinito"
+
+# Network Configuration
+vpc_cidr           = "10.0.0.0/16"
+availability_zones = ["us-east-1a", "us-east-1b"]
+
+# Database Configuration
+db_instance_class = "db.t3.micro"
+db_name          = "mivecinito"
+db_username      = "dbadmin"
+
+# ECS Configuration
+ecs_task_cpu      = 512
+ecs_task_memory   = 1024
+ecs_desired_count = 2
+ecs_min_tasks     = 2
+ecs_max_tasks     = 10
+
+# Container Configuration
+container_port = 3000
+
+# GitHub Configuration (for CI/CD)
+github_org  = "your-github-username"
+github_repo = "mi-vecinito-app"
